@@ -1,0 +1,14 @@
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.GeneratedMSBuildEditorConfig.editorconfig
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.AssemblyInfoInputs.cache
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.AssemblyInfo.cs
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.csproj.CoreCompileInputs.cache
+D:\BangCuuChuong\bin\Debug\net10.0\BangCuuChuong.exe
+D:\BangCuuChuong\bin\Debug\net10.0\BangCuuChuong.deps.json
+D:\BangCuuChuong\bin\Debug\net10.0\BangCuuChuong.runtimeconfig.json
+D:\BangCuuChuong\bin\Debug\net10.0\BangCuuChuong.dll
+D:\BangCuuChuong\bin\Debug\net10.0\BangCuuChuong.pdb
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.dll
+D:\BangCuuChuong\obj\Debug\net10.0\refint\BangCuuChuong.dll
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.pdb
+D:\BangCuuChuong\obj\Debug\net10.0\BangCuuChuong.genruntimeconfig.cache
+D:\BangCuuChuong\obj\Debug\net10.0\ref\BangCuuChuong.dll

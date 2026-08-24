@@ -1,0 +1,14 @@
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.GeneratedMSBuildEditorConfig.editorconfig
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.AssemblyInfoInputs.cache
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.AssemblyInfo.cs
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.csproj.CoreCompileInputs.cache
+D:\DemSoNguyenTo\bin\Debug\net10.0\DemSoNguyenTo.exe
+D:\DemSoNguyenTo\bin\Debug\net10.0\DemSoNguyenTo.deps.json
+D:\DemSoNguyenTo\bin\Debug\net10.0\DemSoNguyenTo.runtimeconfig.json
+D:\DemSoNguyenTo\bin\Debug\net10.0\DemSoNguyenTo.dll
+D:\DemSoNguyenTo\bin\Debug\net10.0\DemSoNguyenTo.pdb
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.dll
+D:\DemSoNguyenTo\obj\Debug\net10.0\refint\DemSoNguyenTo.dll
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.pdb
+D:\DemSoNguyenTo\obj\Debug\net10.0\DemSoNguyenTo.genruntimeconfig.cache
+D:\DemSoNguyenTo\obj\Debug\net10.0\ref\DemSoNguyenTo.dll

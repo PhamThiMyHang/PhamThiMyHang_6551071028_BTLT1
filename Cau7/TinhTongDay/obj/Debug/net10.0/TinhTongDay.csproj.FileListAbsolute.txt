@@ -1,0 +1,14 @@
+D:\TinhTongDay\bin\Debug\net10.0\TinhTongDay.exe
+D:\TinhTongDay\bin\Debug\net10.0\TinhTongDay.deps.json
+D:\TinhTongDay\bin\Debug\net10.0\TinhTongDay.runtimeconfig.json
+D:\TinhTongDay\bin\Debug\net10.0\TinhTongDay.dll
+D:\TinhTongDay\bin\Debug\net10.0\TinhTongDay.pdb
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.GeneratedMSBuildEditorConfig.editorconfig
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.AssemblyInfoInputs.cache
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.AssemblyInfo.cs
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.csproj.CoreCompileInputs.cache
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.dll
+D:\TinhTongDay\obj\Debug\net10.0\refint\TinhTongDay.dll
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.pdb
+D:\TinhTongDay\obj\Debug\net10.0\TinhTongDay.genruntimeconfig.cache
+D:\TinhTongDay\obj\Debug\net10.0\ref\TinhTongDay.dll

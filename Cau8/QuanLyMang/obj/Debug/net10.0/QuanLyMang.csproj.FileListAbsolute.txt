@@ -1,0 +1,14 @@
+D:\QuanLyMang\bin\Debug\net10.0\QuanLyMang.exe
+D:\QuanLyMang\bin\Debug\net10.0\QuanLyMang.deps.json
+D:\QuanLyMang\bin\Debug\net10.0\QuanLyMang.runtimeconfig.json
+D:\QuanLyMang\bin\Debug\net10.0\QuanLyMang.dll
+D:\QuanLyMang\bin\Debug\net10.0\QuanLyMang.pdb
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.AssemblyInfoInputs.cache
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.AssemblyInfo.cs
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.csproj.CoreCompileInputs.cache
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.dll
+D:\QuanLyMang\obj\Debug\net10.0\refint\QuanLyMang.dll
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.pdb
+D:\QuanLyMang\obj\Debug\net10.0\QuanLyMang.genruntimeconfig.cache
+D:\QuanLyMang\obj\Debug\net10.0\ref\QuanLyMang.dll

@@ -1,0 +1,14 @@
+D:\XuLyChuoi\bin\Debug\net10.0\XuLyChuoi.exe
+D:\XuLyChuoi\bin\Debug\net10.0\XuLyChuoi.deps.json
+D:\XuLyChuoi\bin\Debug\net10.0\XuLyChuoi.runtimeconfig.json
+D:\XuLyChuoi\bin\Debug\net10.0\XuLyChuoi.dll
+D:\XuLyChuoi\bin\Debug\net10.0\XuLyChuoi.pdb
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.GeneratedMSBuildEditorConfig.editorconfig
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.AssemblyInfoInputs.cache
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.AssemblyInfo.cs
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.csproj.CoreCompileInputs.cache
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.dll
+D:\XuLyChuoi\obj\Debug\net10.0\refint\XuLyChuoi.dll
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.pdb
+D:\XuLyChuoi\obj\Debug\net10.0\XuLyChuoi.genruntimeconfig.cache
+D:\XuLyChuoi\obj\Debug\net10.0\ref\XuLyChuoi.dll
